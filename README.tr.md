@@ -1,5 +1,6 @@
-# KAYRA-borsa-model-neural-atlas-lab
-
+<p align="center">
+  KAYRA-borsa-model-neural-atlas-lab Türkçe</a>
+</p>
 <p align="center">
   <strong>Finansal Zaman Serileri için Transformer Tabanlı Sinir Ağı</strong>
   <br>
