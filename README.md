@@ -316,9 +316,9 @@ Financial markets involve substantial risk. Historical model performance does no
 
 ## License
 
-Add your preferred open-source license here.
+®
 
-If you intend to distribute the project publicly, consider including a `LICENSE` file in the repository.
+®
 
 ---
 
