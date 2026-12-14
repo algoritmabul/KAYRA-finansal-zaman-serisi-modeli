@@ -1,4 +1,4 @@
-# Bar Model Neural Atlas
+# KAYRA-borsa-model-neural-atlas-lab
 
 <p align="center">
   <strong>A Transformer-Based Neural Network for Financial Time Series</strong>
