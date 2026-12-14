@@ -1,6 +1,6 @@
 <p align="center">
-   <strong>KAYRA-borsa-model-neural-atlas-lab</strong>
-   <strong>Transformer tabanlı finansal zaman serisi modellemesi üzerine deneysel çalışmalar için geliştirilmiştir.</strong>
+   <strong>KAYRA-borsa-model-neural-atlas-lab</strong> </p>
+   <p align="center"><strong>Transformer tabanlı finansal zaman serisi modellemesi üzerine deneysel çalışmalar için geliştirilmiştir.</strong>
   </p>
 <p align="center">
   <strong>Finansal Zaman Serileri için Transformer Tabanlı Sinir Ağı</strong>
