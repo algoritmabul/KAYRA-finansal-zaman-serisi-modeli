@@ -320,9 +320,9 @@ Finansal piyasalar önemli riskler içerir. Geçmiş model performansı gelecekt
 
 ## Lisans
 
-Tercih ettiğiniz açık kaynak lisansını bu bölüme ekleyin.
+¿
 
-Projeyi herkese açık olarak dağıtmayı planlıyorsanız depoya ayrıca bir `LICENSE` dosyası eklemeniz önerilir.
+¿
 
 ---
 
